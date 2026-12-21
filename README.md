@@ -4,13 +4,19 @@ Full stack developer focused on TypeScript, React, and Node.js. I work across we
 
 ## Technical skills
 
-| Area | Technologies |
-| --- | --- |
-| Languages | TypeScript, JavaScript; foundations in C and C++ |
-| Frontend | React, Next.js, HTML, CSS, Tailwind CSS |
-| Backend | Node.js, NestJS, REST APIs, WebSockets |
-| Data and background processing | PostgreSQL, Prisma, Redis, BullMQ |
-| Development and delivery | Git, GitHub, GitHub Actions, Docker, AWS |
+**Frontend**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logoColor=white&logo=typescript) ![React](https://img.shields.io/badge/React-087EA4?style=flat&logoColor=white&logo=react) ![Next.js](https://img.shields.io/badge/Next.js-24292F?style=flat&logoColor=white&logo=nextdotjs) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0F766E?style=flat&logoColor=white&logo=tailwindcss)
+
+**Backend and data**
+
+![Node.js](https://img.shields.io/badge/Node.js-417E38?style=flat&logoColor=white&logo=nodedotjs) ![NestJS](https://img.shields.io/badge/NestJS-C92346?style=flat&logoColor=white&logo=nestjs) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logoColor=white&logo=postgresql) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logoColor=white&logo=prisma) ![Redis](https://img.shields.io/badge/Redis-B32624?style=flat&logoColor=white&logo=redis)
+
+**Tools and deployment**
+
+![Git](https://img.shields.io/badge/Git-C4432B?style=flat&logoColor=white&logo=git) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logoColor=white&logo=githubactions) ![Docker](https://img.shields.io/badge/Docker-1868B7?style=flat&logoColor=white&logo=docker) ![AWS](https://img.shields.io/badge/AWS-52606D?style=flat&logoColor=white)
+
+Also worked with JavaScript, HTML, CSS, WebSockets, and BullMQ, with foundations in C and C++.
 
 ## Areas of experience
 
